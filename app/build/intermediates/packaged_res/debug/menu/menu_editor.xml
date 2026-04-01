@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/action_zoom_in"
+        android:title="Zoom In"
+        android:icon="@drawable/ic_zoom_in" />
+
+    <item
+        android:id="@+id/action_zoom_out"
+        android:title="Zoom Out"
+        android:icon="@drawable/ic_zoom_out" />
+
+    <item
+        android:id="@+id/action_reset"
+        android:title="Reset Image"
+        android:icon="@drawable/ic_reset" />
+
+    <item
+        android:id="@+id/action_deselect"
+        android:title="Deselect"
+        android:icon="@drawable/ic_deselect" />
+
+    <item
+        android:id="@+id/action_save"
+        android:title="Save"
+        android:icon="@drawable/ic_save" />
+
+</menu>

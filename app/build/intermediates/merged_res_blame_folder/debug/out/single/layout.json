@@ -1,0 +1,18 @@
+[
+    {
+        "merged": "com.photocollage.app-mergeDebugResources-36:/layout/item_layout_preview.xml",
+        "source": "com.photocollage.app-main-39:/layout/item_layout_preview.xml"
+    },
+    {
+        "merged": "com.photocollage.app-mergeDebugResources-36:/layout/activity_collage_editor.xml",
+        "source": "com.photocollage.app-main-39:/layout/activity_collage_editor.xml"
+    },
+    {
+        "merged": "com.photocollage.app-mergeDebugResources-36:/layout/activity_layout_selector.xml",
+        "source": "com.photocollage.app-main-39:/layout/activity_layout_selector.xml"
+    },
+    {
+        "merged": "com.photocollage.app-mergeDebugResources-36:/layout/activity_main.xml",
+        "source": "com.photocollage.app-main-39:/layout/activity_main.xml"
+    }
+]

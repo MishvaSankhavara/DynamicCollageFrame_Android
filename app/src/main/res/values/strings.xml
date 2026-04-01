@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Photo Collage</string>
+    <string name="create_collage">Create Collage</string>
+    <string name="choose_layout">Choose Layout</string>
+    <string name="edit_collage">Edit Collage</string>
+    <string name="save">Save</string>
+    <string name="tip_gestures">Tap a photo to select • Pinch to zoom • Drag to reposition • Double-tap to reset</string>
+</resources>
